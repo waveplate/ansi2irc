@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ansi2irc"
+version = "0.1.0"
+description = "Bidirectional converter between ANSI SGR escape sequences and IRC control codes"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    { name = "Waveplate" },
+]
+dependencies = []
+
+[project.scripts]
+ansi2irc = "ansi2irc:main"
+irc2ansi = "ansi2irc:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ansi2irc"]
